@@ -15,12 +15,12 @@ app.use(cors());
 
 //products array
 let products = [
-    { id: 1, name: 'Product 1', description: 'description 1', price: 100, imageUrl: `https://picsum.photos/seed/1/200/200` },
-    { id: 2, name: 'Product 2', description: 'description 2', price: 200, imageUrl: `https://picsum.photos/seed/2/200/200` },
-    { id: 3, name: 'Product 3', description: 'description 3', price: 300, imageUrl: `https://picsum.photos/seed/3/200/200` },
-    { id: 4, name: 'Product 4', description: 'description 4', price: 150, imageUrl: `https://picsum.photos/seed/4/200/200` },
-    { id: 5, name: 'Product 5', description: 'description 5', price: 500, imageUrl: `https://picsum.photos/seed/5/200/200` },
-    { id: 6, name: 'Product 6', description: 'description 6', price: 50, imageUrl: `https://picsum.photos/seed/6/200/200` },
+    { id: 1, name: 'Product 1', description: 'description 1', price: 100, imageUrl: `https://picsum.photos/seed/${Math.random()}/200/200` },
+    { id: 2, name: 'Product 2', description: 'description 2', price: 200, imageUrl: `https://picsum.photos/seed/${Math.random()}/200/200` },
+    { id: 3, name: 'Product 3', description: 'description 3', price: 300, imageUrl: `https://picsum.photos/seed/${Math.random()}/200/200` },
+    { id: 4, name: 'Product 4', description: 'description 4', price: 150, imageUrl: `https://picsum.photos/seed/${Math.random()}/200/200` },
+    { id: 5, name: 'Product 5', description: 'description 5', price: 500, imageUrl: `https://picsum.photos/seed/${Math.random()}/200/200` },
+    { id: 6, name: 'Product 6', description: 'description 6', price: 50, imageUrl: `https://picsum.photos/seed/${Math.random()}/200/200` },
 ];
 
 //implement the get api for getting products
