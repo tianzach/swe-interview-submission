@@ -42,7 +42,7 @@ const ProductList = () => {
         </Toolbar>
       </AppBar>
 
-      <Container maxWidth="lg" sx={{ pb: 8 }}>
+      <Container maxWidth="lg" sx={{ pb: 8, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
         {products.length === 0 ? (
           <Paper elevation={0} sx={{ p: 6, textAlign: 'center', bgcolor: 'transparent' }}>
             <Typography variant="h5" color="text.secondary" gutterBottom>
@@ -53,7 +53,7 @@ const ProductList = () => {
             </Typography>
           </Paper>
         ) : (
-          <Grid container spacing={4}>
+          <Grid container spacing={4} justifyContent="center">
             {products.map((product) => (
               <Grid item key={product.id} xs={12} sm={6} md={4}>
                 <Card
