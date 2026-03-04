@@ -1,11 +1,37 @@
 # SWE INTERVIEW TEST 
 THIS IS TO TEST YOUR SKILLS TO MEET OUR APP DEVELOPMENT REQUIREMENTS
 
-1. Clone this repo to your local machine.
-2. Read `Assignment Requirements` carefully and follow it.
-4. Please commit your entire code to `your own Github repository` 
-5. On your repo, please add step-by-step instructions on how to launch (for both the Backend and Frontend) to the `README.md`
-6. Share your repo link with us via email.
+## How to Launch
+
+### Backend
+1. Navigate to the backend directory:
+   ```bash
+   cd StarterCode/backend
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the server:
+   ```bash
+   npm start
+   ```
+   The backend server will run on port 5001.
+
+### Frontend
+1. Navigate to the frontend directory:
+   ```bash
+   cd StarterCode/frontend
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the application:
+   ```bash
+   npm start
+   ```
+   The frontend application will open in your browser at http://localhost:3000.
 
 HAPPY CODING! </br>
 A Round Entertainment
