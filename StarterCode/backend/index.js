@@ -10,19 +10,17 @@ app.use(express.json());
 //implement the CORS config
 app.use(cors());
 
-//function to generate a url for getting a random image from picsum
-const fetchImageUrl = () => {
-    return `https://picsum.photos/200/200?random=${Math.floor(Math.random() * 1000)}`;
-};
+//function to generate a url for getting a random image from picsum (unused)
+//const fetchImageUrl = ...
 
 //products array
 let products = [
-    { id: 1, name: 'Product 1', description: 'description 1', price: 100, imageUrl: fetchImageUrl() },
-    { id: 2, name: 'Product 2', description: 'description 2', price: 200, imageUrl: fetchImageUrl() },
-    { id: 3, name: 'Product 3', description: 'description 3', price: 300, imageUrl: fetchImageUrl() },
-    { id: 4, name: 'Product 4', description: 'description 4', price: 150, imageUrl: fetchImageUrl() },
-    { id: 5, name: 'Product 5', description: 'description 5', price: 500, imageUrl: fetchImageUrl() },
-    { id: 6, name: 'Product 6', description: 'description 6', price: 50, imageUrl: fetchImageUrl() },
+    { id: 1, name: 'Product 1', description: 'description 1', price: 100, imageUrl: `https://picsum.photos/200/200?random=1` },
+    { id: 2, name: 'Product 2', description: 'description 2', price: 200, imageUrl: `https://picsum.photos/200/200?random=2` },
+    { id: 3, name: 'Product 3', description: 'description 3', price: 300, imageUrl: `https://picsum.photos/200/200?random=3` },
+    { id: 4, name: 'Product 4', description: 'description 4', price: 150, imageUrl: `https://picsum.photos/200/200?random=4` },
+    { id: 5, name: 'Product 5', description: 'description 5', price: 500, imageUrl: `https://picsum.photos/200/200?random=5` },
+    { id: 6, name: 'Product 6', description: 'description 6', price: 50, imageUrl: `https://picsum.photos/200/200?random=6` },
 ];
 
 //implement the get api for getting products
